@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: innout-website
+    name: burger
     env: static
     staticPublishPath: .
     routes:
